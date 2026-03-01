@@ -1,5 +1,4 @@
 #include "input.h"
-
 #include "state.h"
 
 void Input::Update(GLFWwindow* window)
