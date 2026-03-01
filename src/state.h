@@ -17,7 +17,7 @@ class State
 	public:
 	static State* GetInstance();
 
-	// Lib stuff
+	// Library stuff
 	GLFWwindow* window = nullptr;
 	GLFWwindow* shaderReloadContext = nullptr;
 	glm::vec2 windowPx = glm::vec2(1152, 648);
