@@ -17,6 +17,8 @@ void FramebufferSize_Callback(GLFWwindow* window, int width, int height)
 	glViewport(0, 0, width, height);
 	g.windowPx.x = width;
 	g.windowPx.y = height;
+
+	g.aspectRatio = g.windowPx.x/g.windowPx.y;
 }
 
 void Window::Create()
