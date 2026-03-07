@@ -48,6 +48,11 @@ void Render::Init()
 
 void Render::Close()
 {
+	for(auto it : g.shaders)
+	{
+		Shader* shader = it.second;
+		delete shader;
+	}
 }
 
 void Render::Update()
@@ -55,6 +60,7 @@ void Render::Update()
 	ImGui::Text("%.2f ms, %.2f fps", g.deltaTime * 1000, 1/g.deltaTime);
 	glClear(GL_COLOR_BUFFER_BIT);
 
-	g.shaders["default"]->Use();
+	Shader* shader = g.shaders["default"];
+	shader->Use();
 	glDrawElements(GL_TRIANGLES, 6, GL_UNSIGNED_INT, NULL);
 }
